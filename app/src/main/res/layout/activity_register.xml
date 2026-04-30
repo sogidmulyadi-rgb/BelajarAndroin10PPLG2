@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <!-- kartu klayak di js -->
+    <LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:background="@drawable/img_3"
+        android:layout_gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Register Account"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#0D47A1"
+                android:gravity="center"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Silakan isi data di bawah ini"
+                android:textSize="14sp"
+                android:textColor="#564747"
+                android:gravity="center"
+                android:layout_marginBottom="20dp"/>
+
+            <EditText
+                android:id="@+id/edUsername"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukkan Nama"
+                android:padding="12dp"
+                android:backgroundTint="#64B5F6" />
+
+            <EditText
+                android:id="@+id/edEmail"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukkan Email"
+                android:layout_marginTop="12dp"
+                android:padding="12dp"
+                android:inputType="textEmailAddress"
+                android:backgroundTint="#64B5F6"/>
+
+            <EditText
+                android:id="@+id/edAddress"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukkan Alamat"
+                android:layout_marginTop="12dp"
+                android:padding="12dp"
+                android:backgroundTint="#64B5F6"/>
+
+            <EditText
+                android:id="@+id/edPhone"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukkan No WhatsApp"
+                android:layout_marginTop="12dp"
+                android:padding="12dp"
+                android:inputType="number"
+                android:backgroundTint="#64B5F6"/>
+
+            <EditText
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukkan Password"
+                android:layout_marginTop="12dp"
+                android:padding="12dp"
+                android:inputType="textPassword"
+                android:backgroundTint="#64B5F6"/>
+
+            <EditText
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Konfirmasi Password"
+                android:layout_marginTop="12dp"
+                android:padding="12dp"
+                android:inputType="textPassword"
+                android:backgroundTint="#64B5F6"/>
+
+            <Button
+                android:textColor="#000000"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Register"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#2196F3"/>
+
+            <Button
+                android:textColor="#000000"
+                android:id="@+id/btnKembali"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kembali"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#64B5F6"/>
+
+        </LinearLayout>

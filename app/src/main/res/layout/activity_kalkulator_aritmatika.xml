@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:background="@drawable/img_2"
+    android:gravity="center"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".KalkulatorAritmatika">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kalkulator"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:textColor="#000000"
+        android:inputType="number"
+        android:id="@+id/edAngka1"
+        android:layout_margin="10dp"
+        android:hint="angka 1"
+        android:textColorHint="#000000"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <EditText
+        android:textColor="#000000"
+        android:textColorHint="#000000"
+        android:inputType="number"
+        android:id="@+id/edAngka2"
+        android:layout_margin="10dp"
+        android:hint="angka 2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <Button
+            android:textColor="#000000"
+            android:backgroundTint="#2196F3"
+            android:id="@+id/btnTambah"
+            android:text="tambah"
+            android:layout_margin="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <Button
+            android:textColor="#000000"
+            android:backgroundTint="#2196F3"
+            android:layout_margin="5dp"
+            android:id="@+id/btnKurang"
+            android:text="kurang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <Button
+            android:textColor="#000000"
+            android:backgroundTint="#2196F3"
+            android:layout_margin="5dp"
+            android:id="@+id/btnKali"
+            android:text="kali"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <Button
+            android:textColor="#000000"
+            android:backgroundTint="#2196F3"
+            android:layout_margin="5dp"
+            android:id="@+id/btnBagi"
+            android:text="bagi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <TextView
+        android:textColor="#000000"
+        android:id="@+id/txtHasil"
+        android:textSize="30sp"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:text="Hasil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:textColor="#000000"
+        android:backgroundTint="#2196F3"
+        android:layout_margin="10dp"
+        android:id="@+id/btnHapus"
+        android:text="hapus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
